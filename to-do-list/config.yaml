@@ -1,0 +1,17 @@
+server:
+  host: "localhost"
+  port: 8080
+  mode: "debug" # debug, release, test
+
+database:
+  driver: "sqlite3"
+  dsn: "./data/todos.db"
+  migrations_path: "./migrations"
+
+auth:
+  jwt_secret: "your-super-secret-jwt-key-change-this-in-production"
+  jwt_expiry: "24h"
+
+logging:
+  level: "info"
+  format: "json"
